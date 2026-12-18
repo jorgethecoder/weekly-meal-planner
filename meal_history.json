@@ -1,31 +1,5 @@
 [
   {
-    "date": "2026-12-04",
-    "meals": [
-      "Zucchini and Basil Scramble",
-      "Mediterranean Falafel Quinoa Bowl",
-      "Mediterranean Lamb Quinoa Bowl",
-      "Quinoa Breakfast Bowl",
-      "Mediterranean Herb Potato Salad",
-      "Pork Chop with Braised Cabbage",
-      "Greek Tomato and Herb Frittata",
-      "Mediterranean Chickpea Salad",
-      "Baked Seabass with Fennel",
-      "Fruit and Nut Oatmeal",
-      "Lentil Soup with Spinach",
-      "Mediterranean Baked Cod",
-      "Spinach and Tomato Scrambled Eggs",
-      "Tuna and White Bean Salad",
-      "Turkey Meatballs with Zucchini Noodles",
-      "Olive Tapenade Sourdough Slice",
-      "Grilled Chicken Salad Wrap",
-      "Chickpea and Vegetable Mediterranean Stew",
-      "Olive Oil Fried Eggs with Asparagus",
-      "Tuscan White Bean and Kale Soup",
-      "Grilled Rosemary Chicken Breast"
-    ]
-  },
-  {
     "date": "2026-12-12",
     "meals": [
       "Mediterranean Avocado Toast",
@@ -49,6 +23,32 @@
       "Blueberry Almond Flour Pancakes",
       "Quinoa Stuffed Bell Peppers",
       "Beef and Herb Sauté with Potatoes"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "meals": [
+      "Olive Oil Fried Eggs with Asparagus",
+      "Tuscan White Bean and Kale Soup",
+      "Mediterranean Lamb Quinoa Bowl",
+      "Fruit and Nut Oatmeal",
+      "Tuna and White Bean Salad",
+      "Turkey Meatballs with Zucchini Noodles",
+      "Olive Tapenade Sourdough Slice",
+      "Grilled Chicken Salad Wrap",
+      "Chickpea and Vegetable Mediterranean Stew",
+      "Spinach and Tomato Scrambled Eggs",
+      "Lentil Soup with Spinach",
+      "Mediterranean Baked Cod",
+      "Zucchini and Basil Scramble",
+      "Mediterranean Herb Potato Salad",
+      "Pork Chop with Braised Cabbage",
+      "Quinoa Breakfast Bowl",
+      "Arugula Salad with Roasted Tomatoes",
+      "Baked Lemon Herb Salmon",
+      "Greek Tomato and Herb Frittata",
+      "Mediterranean Chickpea Salad",
+      "Baked Seabass with Fennel"
     ]
   }
 ]
