@@ -1,57 +1,5 @@
 [
   {
-    "date": "2026-12-12",
-    "meals": [
-      "Mediterranean Avocado Toast",
-      "White Bean Dip with Fresh Crudités",
-      "Garlic Herb Shrimp Pasta",
-      "Hummus and Cucumber Toast",
-      "Cold Salmon Spinach Salad",
-      "Grilled Lamb Chops with Potatoes",
-      "Almond Butter and Banana Toast",
-      "Turkey and Avocado Salad",
-      "Lemon Grilled Tuna Steak",
-      "Chia Seed Pudding with Coconut Milk",
-      "Roasted Quinoa and Veg Bowl",
-      "Roasted Chicken Thighs with Sweet Potatoes",
-      "Smoked Salmon and Dill Scramble",
-      "Tomato Basil Gazpacho",
-      "Pork Loin with Apple and Green Beans",
-      "Green Smoothie Bowl",
-      "Lemon Shrimp and Avocado Salad",
-      "Turkey Breast with Rosemary Potatoes",
-      "Blueberry Almond Flour Pancakes",
-      "Quinoa Stuffed Bell Peppers",
-      "Beef and Herb Sauté with Potatoes"
-    ]
-  },
-  {
-    "date": "2026-12-18",
-    "meals": [
-      "Olive Oil Fried Eggs with Asparagus",
-      "Tuscan White Bean and Kale Soup",
-      "Mediterranean Lamb Quinoa Bowl",
-      "Fruit and Nut Oatmeal",
-      "Tuna and White Bean Salad",
-      "Turkey Meatballs with Zucchini Noodles",
-      "Olive Tapenade Sourdough Slice",
-      "Grilled Chicken Salad Wrap",
-      "Chickpea and Vegetable Mediterranean Stew",
-      "Spinach and Tomato Scrambled Eggs",
-      "Lentil Soup with Spinach",
-      "Mediterranean Baked Cod",
-      "Zucchini and Basil Scramble",
-      "Mediterranean Herb Potato Salad",
-      "Pork Chop with Braised Cabbage",
-      "Quinoa Breakfast Bowl",
-      "Arugula Salad with Roasted Tomatoes",
-      "Baked Lemon Herb Salmon",
-      "Greek Tomato and Herb Frittata",
-      "Mediterranean Chickpea Salad",
-      "Baked Seabass with Fennel"
-    ]
-  },
-  {
     "date": "2026-12-25",
     "meals": [
       "Almond Milk Oatmeal with Berries",
@@ -75,6 +23,32 @@
       "Mediterranean Avocado Toast",
       "Turkey and Avocado Salad",
       "Grilled Lamb Chops with Potatoes"
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "meals": [
+      "Hummus and Cucumber Toast",
+      "White Bean Dip with Fresh Crudités",
+      "Turkey Breast with Rosemary Potatoes",
+      "Blueberry Almond Flour Pancakes",
+      "Tuscan White Bean and Kale Soup",
+      "Pork Loin with Apple and Green Beans",
+      "Quinoa Breakfast Bowl",
+      "Roasted Quinoa and Veg Bowl",
+      "Garlic Herb Shrimp Pasta",
+      "Chia Seed Pudding with Coconut Milk",
+      "Lentil Soup with Spinach",
+      "Mediterranean Baked Cod",
+      "Fruit and Nut Oatmeal",
+      "Quinoa Stuffed Bell Peppers",
+      "Baked Lemon Herb Salmon",
+      "Zucchini and Basil Scramble",
+      "Tomato Basil Gazpacho",
+      "Mediterranean Lamb Quinoa Bowl",
+      "Olive Tapenade Sourdough Slice",
+      "Tuna and White Bean Salad",
+      "Pork Chop with Braised Cabbage"
     ]
   }
 ]
